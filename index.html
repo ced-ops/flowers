@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="styles.css">
+  <title>Flower Letter Surprise</title>
+</head>
+<body>
+
+ <div class="container">
+
+  <!-- Flower ABOVE envelope -->
+  <div class="flower">
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="center"></div>
+    <div class="stem"></div>
+  </div>
+
+  <div class="envelope" id="envelope">
+
+    <div class="letter">
+
+      <h1>Have a Good Day 🌸</h1>
+
+      <p>
+        I hope your day is filled with happiness,
+        smiles, and full of positiveness☺️
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="tap">Tap the letter 💌</div>
+
+</div>
+
+  <script>
+    const envelope = document.getElementById("envelope");
+const flower = document.querySelector(".flower");
+
+envelope.addEventListener("click", () => {
+  envelope.classList.toggle("open");
+  flower.classList.toggle("show");
+});
+  </script>
+
+</body>
+</html>
